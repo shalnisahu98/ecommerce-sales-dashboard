@@ -42,8 +42,10 @@ ecommerce-sales-dashboard/
 ├── Dataset/
 ├── Dashboard/
 ├── Screenshots/
+├── dark-gradient.jgp
 ├── README.md
 └── .gitignore
+
 
 
 🚀 How to Use
