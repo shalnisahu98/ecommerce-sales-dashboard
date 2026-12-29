@@ -1,4 +1,5 @@
 📊 Ecommerce Sales Dashboard
+
 📌 Project Overview
 
 The Ecommerce Sales Dashboard is a data visualization project designed to analyze and monitor ecommerce business performance. It provides insights into sales, profit, quantity, customer performance, payment modes, and product categories through interactive charts and visualizations.
@@ -32,6 +33,8 @@ Power BI
 Data Visualization
 Data Analysis
 Microsoft Excel / CSV
+
+
 📂 Project Structure
 text
 ecommerce-sales-dashboard/
@@ -41,6 +44,7 @@ ecommerce-sales-dashboard/
 ├── Screenshots/
 ├── README.md
 └── .gitignore
+
 
 🚀 How to Use
 Clone this repository:
