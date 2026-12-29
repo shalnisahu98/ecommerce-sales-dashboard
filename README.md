@@ -64,7 +64,7 @@ ecommerce-sales-dashboard/
 🚀 How to Use
 Clone this repository:
 bash
-
+  git clone https://github.com/shalnisahu98/ecommerce-sales-dashboard.git
 
 Open the project folder.
 Navigate to the Dashboard folder.
